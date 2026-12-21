@@ -1,0 +1,452 @@
+
+/* MEDNOVA HOSPITAL - PREMIUM DESIGN */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #eef3f9;
+  color: #243b53;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 250px;
+  background: #142c4c;
+  color: white;
+  padding: 28px 18px;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.sidebar p {
+  font-size: 12px;
+  color: #a9bfd8;
+  margin-bottom: 35px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 9px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #d7e4f5;
+  text-align: left;
+  font-size: 14px;
+  transition: .25s;
+}
+
+.sidebar button:hover,
+.sidebar button.active {
+  background: #2878d0;
+  color: white;
+}
+
+/* MAIN CONTENT */
+
+.main,
+.main-content {
+  margin-left: 250px;
+  padding: 32px;
+  min-height: 100vh;
+}
+
+/* TOP HEADER */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  gap: 15px;
+}
+
+.topbar h1 {
+  color: #183b61;
+  font-size: 27px;
+}
+
+.topbar p {
+  color: #8494a8;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.refresh-btn {
+  background: #2878d0;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+}
+
+/* HERO SECTION */
+
+.hero,
+.welcome {
+  background: linear-gradient(110deg, #1769b0, #4b9be4);
+  color: white;
+  padding: 38px;
+  border-radius: 18px;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 25px rgba(31, 105, 170, .15);
+}
+
+.hero h2,
+.welcome h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.hero p,
+.welcome p {
+  color: #e8f4ff;
+  line-height: 1.7;
+}
+
+/* STAT CARDS */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.stat-card {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  border: 1px solid #e7edf5;
+  box-shadow: 0 5px 18px rgba(31, 55, 80, .05);
+  transition: .25s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(31, 55, 80, .1);
+}
+
+.stat-card span {
+  display: block;
+  color: #718399;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  color: #1769b0;
+  margin-top: 13px;
+}
+
+/* CONTENT CARDS */
+
+.panel {
+  background: white;
+  padding: 26px;
+  border-radius: 15px;
+  border: 1px solid #e7edf5;
+  box-shadow: 0 5px 18px rgba(31, 55, 80, .05);
+  margin-bottom: 25px;
+}
+
+.panel h3 {
+  font-size: 19px;
+  color: #183b61;
+  margin-bottom: 10px;
+}
+
+.panel > p {
+  font-size: 13px;
+  color: #8795a8;
+  margin-bottom: 20px;
+}
+
+/* QUICK ACTIONS */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 18px 0 28px;
+}
+
+.actions button,
+.action-btn {
+  background: #2878d0;
+  color: white;
+  border: none;
+  padding: 13px 19px;
+  border-radius: 9px;
+  font-weight: 600;
+}
+
+.actions button:hover,
+.action-btn:hover {
+  background: #155da8;
+}
+
+/* FORMS */
+
+.patient-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce5ef;
+  border-radius: 9px;
+  background: #f9fbfe;
+  outline: none;
+  color: #243b53;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #2878d0;
+  background: white;
+  box-shadow: 0 0 0 3px #2878d018;
+}
+
+textarea {
+  min-height: 90px;
+}
+
+.patient-form button,
+.panel form button {
+  background: #2878d0;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 9px;
+}
+
+/* TABLE */
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 580px;
+}
+
+thead {
+  background: #edf4fc;
+}
+
+th {
+  text-align: left;
+  padding: 16px;
+  font-size: 13px;
+  color: #24496e;
+}
+
+td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #edf1f6;
+  font-size: 13px;
+  color: #52677d;
+}
+
+tbody tr:hover {
+  background: #f7faff;
+}
+
+td button {
+  padding: 8px 12px;
+  background: #2878d0;
+  color: white;
+  border: none;
+  border-radius: 7px;
+}
+
+/* STATUS */
+
+.status-text {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #e8f2ff;
+  color: #1769b0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ANALYTICS */
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 25px 0;
+}
+
+.chart-row {
+  margin-top: 23px;
+}
+
+.chart-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.chart-track {
+  height: 12px;
+  background: #edf2f8;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.chart-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width .5s;
+}
+
+/* AI SECTION */
+
+.ai-card,
+.prediction-result {
+  background: #edf5ff;
+  padding: 23px;
+  border-radius: 12px;
+  border-left: 4px solid #2878d0;
+  margin-top: 18px;
+}
+
+.ai-card h3,
+.prediction-result h3 {
+  color: #1769b0;
+  margin-bottom: 10px;
+}
+
+.ai-card p,
+.prediction-result p {
+  color: #52677d;
+  line-height: 1.7;
+}
+
+/* HOSPITAL INFORMATION */
+
+.hospital-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.hospital-info div {
+  padding: 18px;
+  background: #f3f7fc;
+  border-radius: 10px;
+}
+
+.hospital-info strong {
+  display: block;
+  color: #24496e;
+  margin-bottom: 8px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8795a8;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .sidebar {
+    width: 190px;
+    padding: 18px 10px;
+  }
+
+  .main,
+  .main-content {
+    margin-left: 190px;
+    padding: 20px;
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .patient-form,
+  .hospital-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .sidebar {
+    width: 65px;
+    padding: 12px 5px;
+  }
+
+  .sidebar h2 {
+    font-size: 10px;
+  }
+
+  .sidebar p {
+    display: none;
+  }
+
+  .sidebar button {
+    font-size: 0;
+    padding: 12px 3px;
+  }
+
+  .main,
+  .main-content {
+    margin-left: 65px;
+    padding: 13px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero,
+  .welcome {
+    padding: 22px;
+  }
+}
